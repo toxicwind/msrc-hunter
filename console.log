@@ -1,0 +1,55 @@
+nohup: ignoring input
+[2026-10-19T06:37:50.166Z] vs=1.143.0-insider win=10.0.26200.0
+[2026-10-19T06:37:50.171Z] [INIT] msrc-hunter
+[2026-10-19T06:37:50.172Z] 
+=== iteration 1/5 ===
+[2026-10-19T06:37:52.465Z] [SCAN] 0 candidate(s): none
+[2026-10-19T06:37:52.465Z] [SCAN] no renderer-owned HTTP listener — is VS Code Insiders open? Waiting 10s.
+[2026-10-19T06:38:02.473Z] 
+=== iteration 2/5 ===
+[2026-10-19T06:38:04.065Z] [SCAN] 0 candidate(s): none
+[2026-10-19T06:38:04.065Z] [SCAN] no renderer-owned HTTP listener — is VS Code Insiders open? Waiting 10s.
+[2026-10-19T06:38:14.070Z] 
+=== iteration 3/5 ===
+[2026-10-19T06:38:15.422Z] [SCAN] 0 candidate(s): none
+[2026-10-19T06:38:15.422Z] [SCAN] no renderer-owned HTTP listener — is VS Code Insiders open? Waiting 10s.
+[2026-10-19T06:38:25.424Z] 
+=== iteration 4/5 ===
+[2026-10-19T06:38:26.893Z] [SCAN] 0 candidate(s): none
+[2026-10-19T06:38:26.893Z] [SCAN] no renderer-owned HTTP listener — is VS Code Insiders open? Waiting 10s.
+[2026-10-19T06:38:36.893Z] 
+=== iteration 5/5 ===
+[2026-10-19T06:38:38.423Z] [SCAN] 0 candidate(s): none
+[2026-10-19T06:38:38.423Z] [SCAN] no renderer-owned HTTP listener — is VS Code Insiders open? Waiting 10s.
+[2026-10-19T06:38:48.434Z] [REPORT] C:\Users\beebe\msrc-hunter\report.md
+[2026-10-19T06:38:48.435Z] [DONE] auth=0 body=0
+[2026-10-19T06:38:48.436Z] [DONE] report: C:\Users\beebe\msrc-hunter\report.md
+[2026-10-19T06:38:48.436Z] [DONE] evidence: C:\Users\beebe\msrc-hunter\evidence/
+nohup: ignoring input
+[2026-10-19T06:40:44.183Z] vs=1.143.0-insider win=10.0.26200.0
+[2026-10-19T06:40:44.188Z] [INIT] max-hunter — killing local agent-host, squatting pipe, racing ports
+[2026-10-19T06:40:44.189Z] [SQUAT] target pipe: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06
+[2026-10-19T06:40:44.754Z] [SQUAT] no local agent-host found; attempting bind anyway
+[2026-10-19T06:40:44.756Z] [SQUAT] bind failed: EBUSY
+[2026-10-19T06:40:45.273Z] [RUNTIME] PID 9704
+[2026-10-19T06:40:45.661Z] [RUNTIME] pipe: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06
+[2026-10-19T06:40:47.171Z] [RUNTIME] pipe: Copilot.UndockedHost.BrowserOwned
+[2026-10-19T06:40:47.172Z] [RUNTIME] Copilot.UndockedHost.BrowserOwned err: ENOTCONN
+[2026-10-19T06:40:48.741Z] [RACE] bound :49671 (pid 5628) — waiting 5s
+[2026-10-19T06:40:53.754Z] [RACE] bound :42050 (pid 25484) — waiting 5s
+[2026-10-19T06:40:58.757Z] [REPORT] C:\Users\beebe\msrc-hunter\report.md
+[2026-10-19T06:40:58.758Z] [DONE]
+nohup: ignoring input
+[2026-10-19T06:48:39.897Z] vs=1.143.0-insider win=10.0.26200.0
+[2026-10-19T06:48:39.901Z] [INIT] max-hunter — killing local agent-host, squatting pipe, racing ports
+[2026-10-19T06:48:39.902Z] [SQUAT] target pipe: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06
+[2026-10-19T06:48:40.278Z] [SQUAT] no local agent-host found; attempting bind anyway
+[2026-10-19T06:48:40.280Z] [SQUAT] bind failed: EBUSY
+[2026-10-19T06:48:40.690Z] [RUNTIME] PID 9704
+[2026-10-19T06:48:40.994Z] [RUNTIME] pipe: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06
+[2026-10-19T06:48:42.508Z] [RUNTIME] pipe: Copilot.UndockedHost.BrowserOwned
+[2026-10-19T06:48:42.509Z] [RUNTIME] Copilot.UndockedHost.BrowserOwned err: ENOTCONN
+[2026-10-19T06:48:43.659Z] [RACE] bound :49671 (pid 5628) — waiting 5s
+[2026-10-19T06:48:48.676Z] [RACE] bound :42050 (pid 25484) — waiting 5s
+[2026-10-19T06:48:53.679Z] [REPORT] C:\Users\beebe\msrc-hunter\report.md
+[2026-10-19T06:48:53.679Z] [DONE]

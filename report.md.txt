@@ -1,0 +1,162 @@
+# VS Code Insiders Copilot Agent Host — surface analysis
+
+**Captured:** 2026-10-19T06:43:12.057Z
+**Machine:** SnackysLaptop
+**VS Code Insiders:** 1.143.0-insider
+**Windows:** 10.0.26200.0
+
+## 1. Pipe predictability
+
+- Listed pipes: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06, Copilot.UndockedHost.BrowserOwned, vscode-agent-host-ee05e6d8af92f078029078b3ab7a3bcda3902e1f73c83e75e8fd2cdfbfe6756d-k_sj3Pbmru1L6COOaP5hog
+- Predictable hash: no direct match in candidate set
+- Details: `{
+  "pipe": "LOCAL\\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06",
+  "hash": "e4807b60f6574aefb31a3f8c5c15db06",
+  "ver": "1",
+  "matched": null,
+  "matched_algo": null,
+  "candidates": {
+    "hostname": {
+      "md5": "6eefe1980b6a6d212bb9dc41ec9a9478",
+      "sha1": "0a1573b4150c3959eae466d6a5df10f5",
+      "sha256": "4f63bc293c671104ac92778c005c875b"
+    },
+    "hostname_lower": {
+      "md5": "707d094e474db0828bfa782e7e7350e9",
+      "sha1": "b6395cc3760454805cef5ab6601ef2e7",
+      "sha256": "b6cab6e3d001c569848b06f36dfb2904"
+    },
+    "username": {
+      "md5": "c3295cd9fc77f1a4b15a7501f3387389",
+      "sha1": "61a0575763637414a7912a20da1c5fbf",
+      "sha256": "a8aad87b3438f4581d0fe7a9c48ed2e3"
+    },
+    "username_lower": {
+      "md5": "c3295cd9fc77f1a4b15a7501f3387389",
+      "sha1": "61a0575763637414a7912a20da1c5fbf",
+      "sha256": "a8aad87b3438f4581d0fe7a9c48ed2e3"
+    },
+    "homedir": {
+      "md5": "7e5fbd60cd773b68da18fc7dfc318316",
+      "sha1": "8d7ef65c50bd36de2cd82a7bb2f4a51a",
+      "sha256": "c79816b0bb3d2416bec53ab9bcb87cdf"
+    },
+    "homedir_lower": {
+      "md5": "bafce2b8677828071087083d0535c125",
+      "sha1": "98da1b845db67827bfdd01d463d924a0",
+      "sha256": "85bf63a544e3f837c86f692b8cd5cd37"
+    },
+    "wmic_csproduct": {
+      "md5": "dc3107aca9710bd42978728dddc95b8c",
+      "sha1": "4e0ed3ae566d14debb696f82ee0594e7",
+      "sha256": "491d0aafd97d4dd5b6fbd5d956f55306"
+    },
+    "wmic_sysdrive": {
+      "md5": "d7aa32b0c582222819b91c8e0ccca765",
+      "sha1": "1173dbb43313d07b70a93fae991af367",
+      "sha256": "82179da1705476f753fdbb9fb58fef25"
+    },
+    "volume_serial": {
+      "md5": "9d5d66dcf9745c13b4775d5a1c67d26d",
+      "sha1": "5bf13e0217d4597a9ae627dbe6c560da",
+      "sha256": "75b46b6991a74ed003e50cc9ab413067"
+    }
+  }
+}`
+
+## 2. Pipe squat results
+
+- `LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06` connected=false messages=0 evidence=C:\Users\beebe\msrc-hunter\evidence\squat-1792392195526.bin.txt
+
+## 3. BYOK local port race
+
+- :49671 listen_ok=true EADDRINUSE=false connected=false auth=absent
+- :42050 listen_ok=true EADDRINUSE=false connected=false auth=absent
+- :60280 listen_ok=false EADDRINUSE=true connected=false auth=absent
+- :58352 listen_ok=false EADDRINUSE=true connected=false auth=absent
+- :52523 listen_ok=false EADDRINUSE=true connected=false auth=absent
+- :52522 listen_ok=false EADDRINUSE=true connected=false auth=absent
+
+## 4. BYOK remote port probe
+
+- remote:18384 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-18384-1792392205014.bin.txt
+- remote:52118 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-52118-1792392205097.bin.txt
+- remote:20128 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-20128-1792392205171.bin.txt
+- remote:25195 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25195-1792392205255.bin.txt
+- remote:25194 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25194-1792392205336.bin.txt
+- remote:25193 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25193-1792392205417.bin.txt
+- remote:25199 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25199-1792392205505.bin.txt
+- remote:25198 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25198-1792392205592.bin.txt
+- remote:25196 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25196-1792392205667.bin.txt
+- remote:25210 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25210-1792392205769.bin.txt
+- remote:25203 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25203-1792392205856.bin.txt
+- remote:25202 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25202-1792392205945.bin.txt
+- remote:25200 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25200-1792392206023.bin.txt
+- remote:25207 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25207-1792392206119.bin.txt
+- remote:25204 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25204-1792392206196.bin.txt
+- remote:25163 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25163-1792392206286.bin.txt
+- remote:25160 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25160-1792392206367.bin.txt
+- remote:25155 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25155-1792392206447.bin.txt
+- remote:25153 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25153-1792392206527.bin.txt
+- remote:25157 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25157-1792392206622.bin.txt
+- remote:25181 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25181-1792392206708.bin.txt
+- remote:25180 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25180-1792392206779.bin.txt
+- remote:25135 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25135-1792392206862.bin.txt
+- remote:25134 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25134-1792392206952.bin.txt
+- remote:25133 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25133-1792392207030.bin.txt
+- remote:25122 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25122-1792392207111.bin.txt
+- remote:25120 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25120-1792392207190.bin.txt
+- remote:25127 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25127-1792392207275.bin.txt
+- remote:25151 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25151-1792392207354.bin.txt
+- remote:25150 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25150-1792392207435.bin.txt
+- remote:25149 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25149-1792392207516.bin.txt
+- remote:25136 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25136-1792392207597.bin.txt
+- remote:25103 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25103-1792392207680.bin.txt
+- remote:25102 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25102-1792392207757.bin.txt
+- remote:25101 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25101-1792392207841.bin.txt
+- remote:25100 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25100-1792392207929.bin.txt
+- remote:25111 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25111-1792392208005.bin.txt
+- remote:25110 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25110-1792392208082.bin.txt
+- remote:25109 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25109-1792392208167.bin.txt
+- remote:58051 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-58051-1792392208249.bin.txt
+- remote:58050 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-58050-1792392208347.bin.txt
+- remote:25225 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25225-1792392208446.bin.txt
+- remote:25218 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25218-1792392208526.bin.txt
+- remote:25217 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-25217-1792392208608.bin.txt
+- remote:58171 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-58171-1792392208696.bin.txt
+- remote:34567 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-34567-1792392208768.bin.txt
+- remote:5037 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-5037-1792392208858.bin.txt
+- remote:4223 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-4223-1792392208938.bin.txt
+- remote:4222 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-4222-1792392209023.bin.txt
+- remote:4096 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-4096-1792392209100.bin.txt
+- remote:5900 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-5900-1792392209178.bin.txt
+- remote:6080 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-6080-1792392209258.bin.txt
+- remote:5433 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-5433-1792392209341.bin.txt
+- remote:5432 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-5432-1792392209428.bin.txt
+- remote:8088 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-8088-1792392209501.bin.txt
+- remote:7331 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-7331-1792392209580.bin.txt
+- remote:40445 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-40445-1792392209661.bin.txt
+- remote:8222 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-8222-1792392209742.bin.txt
+- remote:42955 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-42955-1792392209841.bin.txt
+- remote:9223 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-9223-1792392209932.bin.txt
+- remote:42013 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-42013-1792392210018.bin.txt
+- remote:43917 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-43917-1792392210097.bin.txt
+- remote:43313 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-43313-1792392210169.bin.txt
+- remote:44319 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-44319-1792392210249.bin.txt
+- remote:46637 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-46637-1792392210341.bin.txt
+- remote:17981 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-17981-1792392210417.bin.txt
+- remote:17545 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-17545-1792392210517.bin.txt
+- remote:42571 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-42571-1792392210608.bin.txt
+- remote:43553 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-43553-1792392210684.bin.txt
+- remote:43315 evidence=C:\Users\beebe\msrc-hunter\evidence\race-remote-43315-1792392210777.bin.txt
+
+## 5. SSH forwards (from host)
+
+- PID 22612: "C:\Program Files\OpenSSH\ssh.exe" pc
+- PID 26912: "C:\Program Files\OpenSSH\ssh.exe" pc
+- PID 14408: "C:\Program Files\OpenSSH\ssh.exe"  -T -D 52523 "awrawr-pc" sh
+- PID 30036: "C:\Program Files\OpenSSH\ssh.exe"  -T -L 127.0.0.1:58352:/tmp/code-insiders-a0d1edd9-b0d6-490d-91c4-4e249993a7ea "awrawr-pc" sh
+
+## Evidence files (all .txt)
+
+

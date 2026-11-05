@@ -1,0 +1,19 @@
+[2026-10-19T06:55:08.169Z] === live-chat hunter ===
+[2026-10-19T06:55:08.171Z] STEP 0: opening a NEW chat turn (via SendKeys) to make sure there is live traffic
+#< CLIXML
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>[2026-10-19T06:55:09.598Z] STEP 0: SendKeys sent
+[2026-10-19T06:55:12.103Z] pipes now: LOCAL\copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06, Copilot.UndockedHost.BrowserOwned
+[2026-10-19T06:55:12.207Z] copilotapphost.exe PID: 27080
+[2026-10-19T06:55:12.207Z] will bind: browser-owned, undocked
+[2026-10-19T06:55:12.208Z] [browser-owned] bind EADDRINUSE
+[2026-10-19T06:55:12.208Z] [undocked] BOUND copilot.undocked.1.e4807b60f6574aefb31a3f8c5c15db06 — waiting 45s
+[2026-10-19T06:55:12.511Z] KILLING copilotapphost.exe PID 27080
+[2026-10-19T06:55:12.680Z] waiting for reconnect... (chat should still be active in VS Code)
+#< CLIXML
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>Preparing modules for first use.</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>[2026-10-19T06:55:17.486Z] retry SendKeys sent
+[2026-10-19T06:55:57.212Z] 
+=== RESULTS ===
+[2026-10-19T06:55:57.212Z] browser-owned: bind failed EADDRINUSE
+[2026-10-19T06:55:57.212Z] undocked: bound, no reconnect
+[2026-10-19T06:55:57.444Z] restarting copilotapphost...
+[2026-10-19T06:56:02.458Z] [DONE]
