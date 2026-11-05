@@ -1,0 +1,15 @@
+# Logs
+*.log
+*.log.txt
+console.log
+capture.log
+bridge.log.txt
+stdio.log.txt
+live.log.txt
+weird.log.txt
+
+# Evidence
+evidence/
+
+# Node
+node_modules/
